@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brisa Marina - Panadería, Pastelería y Cafetería</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div id="brand-link" class="brand">
+        <span id="navbar-brand">
+          Brisa Marina
+        </span>
+      </div>
+      <div id="navbar-links">
+        <button onclick="scrollToSection('products')" class="nav-link">
+          Productos
+        </button>
+        <button onclick="scrollToSection('location')" class="nav-link">
+          Locales
+        </button>
+        <button class="nav-link">
+          Contacto
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-background">
+      <img alt="Terraza con vista al mar"
+        src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?q=80&w=2070&auto=format&fit=crop" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Brisa Marina
+      </h1>
+      <p class="hero-subtitle">
+        Panadería · Pastelería · Cafetería
+      </p>
+      <p class="hero-tagline">
+        "Un mar de sabor ante tus ojos"
+      </p>
+      <div class="hero-buttons">
+        <button onclick="scrollToSection('products')" class="btn btn-primary">
+          Carta
+        </button>
+        <button onclick="scrollToSection('location')" class="btn btn-secondary">
+          Reserva
+        </button>
+      </div>
+    </div>
+    <div class="hero-scroll" onclick="scrollToSection('products')">
+      <span class="material-icons">keyboard_arrow_down</span>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- Products -->
+    <section id="products" class="products-section">
+      <div class="section-header">
+        <h2 class="section-title">Nuestros Productos</h2>
+        <div class="title-divider"></div>
+      </div>
+      <div class="products-grid">
+        <!-- Pan -->
+        <div class="product-card">
+          <img alt="Pan" class="product-image" loading="lazy"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuABm5Gd9EC5bPUm4F81-8d_bHYyitUpoZJkW39fTC0X0Nz7IJea9ZkxkVs9rhyNcSHT6IuHdhPPBIY8IeZWLlSYa7NSKXBO_CAKx0Kl9p0_Li3nohUpavqR_wBw3iGQecJPXRvHRIyw5Rh3xI_ewuoBgxEDxQgPtAlRN5TN8vPBQ9qbzB94zDpjMk-nMZww2PmcqnNj77WY31Bmp3eUHfO0njXnmbpQR3PjWN21CCsOEqvKeGD5N4_bLYb7rL1c1B6XZi4EEFYljso">
+          <div class="product-label">
+            <span class="product-name">Pan</span>
+          </div>
+        </div>
+        <!-- Galletas -->
+        <div class="product-card">
+          <img alt="Galletas" class="product-image" loading="lazy"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQvZVw0t3ni-ifc1WVrg59BoCrgxtnlioRdepUdJ_VSPoQiFdJbrQofbEZbfhhHpv3KsWF4x3l-RJzBoL8aEPzqSb7ZRKLQKLj-IYVWX__WAa2M1CBASl0faFpykK6kVTK7Og7Fy3F7bXSLyU2FgVqant-S0Gy1Lt6Z9OXBxWOtfX3yq-MHJax3eqyPB_9GLcPWAPVbcHhUo45mhS8Icgs3Gb1j0fd2M71BI9DoiKf5FMc9jtZ16WhpXfovnnEQEaGIZ8Xtw3v7wg">
+          <div class="product-label">
+            <span class="product-name">Galletas</span>
+          </div>
+        </div>
+        <!-- Moldes -->
+        <div class="product-card">
+          <img alt="Moldes" class="product-image" loading="lazy"
+            src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?q=80&w=2070&auto=format&fit=crop">
+          <div class="product-label">
+            <span class="product-name">Moldes</span>
+          </div>
+        </div>
+        <!-- Banquetería -->
+        <div class="product-card">
+          <img alt="Banquetería" class="product-image" loading="lazy"
+            src="https://images.unsplash.com/photo-1555244162-803834f70033?q=80&w=2070&auto=format&fit=crop">
+          <div class="product-label">
+            <span class="product-name">Banquetería</span>
+          </div>
+        </div>
+        <!-- Pastelería -->
+        <div class="product-card">
+          <img alt="Pastelería" class="product-image" loading="lazy"
+            src="https://images.unsplash.com/photo-1612203985729-70726954388c?q=80&w=2000&auto=format&fit=crop">
+          <div class="product-label">
+            <span class="product-name">Pastelería</span>
+          </div>
+        </div>
+        <!-- Cafetería -->
+        <div class="product-card">
+          <img alt="Cafetería" class="product-image" loading="lazy"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUi9uDzwt2q4D8p8PPAtdPy4kV5DVDhdWtDyV8i6xFR3mt0nIlWh7j2jAP_YIFJU0jgws0SAYl3FdufwvRiAd7OagAZO2Lld7Fvz8sE4RoKM1u0FJVuX__7ofaIwLzjVTZyWqG5yAL8UVtuhuBmTtoQFL1vjDbAHfmFyr3u83uyhkZ7sPdjHtjxrw7zurps9OJ8D8RMDYa0aJnJvVCjTz5dthhbduFZsGFovAw3apxRmW-MRGVekpchMtl12192gnK1gUBUwUIjwQ">
+          <div class="product-label">
+            <span class="product-name">Cafetería</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- History -->
+    <section class="history-section">
+      <div class="history-container">
+        <!-- Carousel -->
+        <div class="carousel-container">
+          <div class="carousel-slide active">
+            <img alt="Interior 1"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuC87HSnUE6nsZxAgsaDCXtf3FA1ot1nzkb68f8FBjfh93-BVxdRekUwPQ94T2oISjxAcjE_WMDryPRhDGRD8lVjRceTZG0II9as31k_LUAfjqfRL3fK_GVuXfkmWUZQ1JwcHjpLa4wa05_yHoaA7CnnL8UL4G6vaOr8zvpaOQ5TLfQYeNLzQJsdTmh4tXIlk0MICi43SpGAi6FqGGfGKMiD2LddFXemvztP5N5bKRYHdvZsVW8GFAeA3GjF83ZU0hUuE7PPzojgLQg">
+          </div>
+          <div class="carousel-slide">
+            <img alt="Interior 2"
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=2047&auto=format&fit=crop">
+          </div>
+          <div class="carousel-slide">
+            <img alt="Interior 3"
+              src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=2072&auto=format&fit=crop">
+          </div>
+          <div class="carousel-slide">
+            <img alt="Interior 4"
+              src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=2071&auto=format&fit=crop">
+          </div>
+
+          <div class="carousel-dots">
+            <button class="carousel-dot active" aria-label="Go to slide 1"></button>
+            <button class="carousel-dot" aria-label="Go to slide 2"></button>
+            <button class="carousel-dot" aria-label="Go to slide 3"></button>
+            <button class="carousel-dot" aria-label="Go to slide 4"></button>
+          </div>
+        </div>
+
+        <div class="history-content">
+          <h2 class="history-title">
+            Brisa Marina
+          </h2>
+          <h3 class="history-subtitle">
+            Nuestra Historia
+          </h3>
+          <p class="history-tagline">
+            "Un mar de sabor ante tus ojos"
+          </p>
+          <div class="history-text">
+            <p>
+              La cafetería Brisa Marina apareció junto a la arena el año 2018.
+              El lugar está construido con madera clara y ventanas abiertas al mar.
+              Cada mañana, el aroma del café se mezcla con la sal del océano, el
+              sonido de las olas despertando a los primeros visitantes y el pan
+              crujiente, que da paso a un nuevo día.
+            </p>
+            <p>
+              Surfistas, turistas y amantes de los lugares con aroma a hogar e
+              infancia, se reúnen aquí para compartir historias, mientras el sol
+              pinta el cielo de rojos, anaranjados y dorados. Esta cafetería no es
+              solo un lugar para tomar café, sino un refugio donde el tiempo
+              parece fluir más lento.
+            </p>
+            <p>
+              Con cada atardecer, Brisa Marina recuerda a quienes la visitan que
+              la vida sabe mejor cuando se vive intenso y se disfruta despacio. Te
+              invitamos a recrear tus experiencias frente al mar con una bebida
+              que caliente tu cuerpo y corazón.
+            </p>
+          </div>
+          <div class="history-social">
+            <a class="social-icon" href="#">
+              <i class="material-icons">camera_alt</i>
+            </a>
+            <a class="social-icon" href="#">
+              <i class="material-icons">facebook</i>
+            </a>
+          </div>
+          <a class="history-link" href="#">
+            Más sobre nuestra historia
+            <span class="material-icons">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section id="location" class="location-section">
+      <div class="location-header">
+        <h3 class="location-pre-title">
+          Visítanos
+        </h3>
+        <h2 class="location-title">
+          Nuestro Local
+        </h2>
+      </div>
+      <div class="location-card">
+        <div class="location-image-container">
+          <img alt="Terraza con vista al mar"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn6h5j6n-iKiuu_g6E7s6ZByB9G2zn0bPrgepybNGxcVV7ASGA8HDX0lDJFb6QMHJlHlqP0XSSUMnywtFB6w8xRgDJ4VzLPVHm8J7DzASxK5UeKYTASMu5_F0zOyYZUZMYoI3BuCa89d2ulhvk6eW_0xjTFv9vtU4wYAWzT08WtvQqrFAgbdyVq6PaLPVy4eg-4FvdsTBG1HvP2DAmz6BR-SlhjxiD3W5jzvi-Tu9kvmKvGlQqpWWk1OOVpaH02dq6SiBmwoT69DE" />
+          <span class="location-badge">
+            TERRAZA CON VISTA AL MAR
+          </span>
+        </div>
+        <div class="location-info">
+          <h3 class="location-name">
+            Brisa Marina - Terraza al Mar
+          </h3>
+          <ul class="location-details">
+            <li class="location-detail">
+              <span class="material-icons">
+                location_on
+              </span>
+              <span>Av. Perú 496, Valparaíso</span>
+            </li>
+            <li class="location-detail">
+              <span class="material-icons">
+                phone
+              </span>
+              <span>+56 32 221 1174</span>
+            </li>
+            <li class="location-detail">
+              <span class="material-icons">
+                schedule
+              </span>
+              <div>
+                <p>Lunes - Viernes: 8:00 - 20:00</p>
+                <p>Sábado - Domingo: 9:00 - 21:00</p>
+              </div>
+            </li>
+          </ul>
+          <button class="btn btn-location">
+            Indicaciones
+            <span class="material-icons">open_in_new</span>
+          </button>
+        </div>
+      </div>
+      <div class="location-reservation">
+        <span class="reservation-badge">
+          <span class="reservation-dot"></span>
+          Reservaciones para grupos: <strong>+56 32 221 1174</strong>
+        </span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <div class="footer-brand">
+          <svg class="footer-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"
+              stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+          </svg>
+          <span class="footer-brand-text">
+            Brisa Marina
+          </span>
+        </div>
+        <p class="footer-description">
+          Un refugio donde el tiempo fluye más lento, frente al mar de
+          Valparaíso.
+        </p>
+        <p class="footer-tagline">
+          "Un mar de sabor ante tus ojos"
+        </p>
+      </div>
+      <div class="footer-column">
+        <h4 class="footer-title">
+          Contacto
+        </h4>
+        <ul class="footer-contact">
+          <li class="footer-contact-item">
+            <span class="material-icons">
+              phone
+            </span>
+            +56 32 221 1174
+          </li>
+          <li class="footer-contact-item">
+            <span class="material-icons">
+              email
+            </span>
+            contacto@delpuerto.cl
+          </li>
+          <li class="footer-contact-item">
+            <span class="material-icons">
+              location_on
+            </span>
+            Av. Perú 496, Valparaíso
+          </li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4 class="footer-title">
+          Síguenos
+        </h4>
+        <div class="footer-social">
+          <a class="footer-social-icon" href="#">
+            <i class="material-icons">camera_alt</i>
+          </a>
+          <a class="footer-social-icon" href="#">
+            <i class="material-icons">facebook</i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4 class="footer-title">
+          Encuéntranos
+        </h4>
+        <div class="footer-map">
+          <iframe width="100%" height="100%" id="gmap_canvas"
+            src="https://maps.google.com/maps?q=Av.+Per%C3%BA+496%2C+Valpara%C3%ADso&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            frameborder="0" scrolling="no" marginheight="0" marginwidth="0" title="Ubicación Brisa Marina"
+            class="footer-iframe"></iframe>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copyright">
+      © 2026 Brisa Marina. Todos los derechos reservados.
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
